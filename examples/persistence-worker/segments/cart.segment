@@ -1,0 +1,6 @@
+cart/addItem -> cart
+cart/getCart -> cart
+cart/removeItem -> cart
+cart/checkout -> cart
+cart/clearCart -> cart
+persistence/provider -> cart

@@ -1,0 +1,77 @@
+### Add item to cart
+POST http://127.0.0.1:3000/cart/addItem
+Content-Type: application/json
+
+["user123", "prod-001", "Wireless Mouse", 29.99, 1]
+
+###
+
+### Add another item
+POST http://127.0.0.1:3000/cart/addItem
+Content-Type: application/json
+
+["user123", "prod-002", "Mechanical Keyboard", 89.99, 1]
+
+###
+
+### Add more quantity of first item
+POST http://127.0.0.1:3000/cart/addItem
+Content-Type: application/json
+
+["user123", "prod-001", "Wireless Mouse", 29.99, 2]
+
+###
+
+### Get cart
+POST http://127.0.0.1:3000/cart/getCart
+Content-Type: application/json
+
+["user123"]
+
+###
+
+### Remove item
+POST http://127.0.0.1:3000/cart/removeItem
+Content-Type: application/json
+
+["user123", "prod-002"]
+
+###
+
+### Checkout
+POST http://127.0.0.1:3000/cart/checkout
+Content-Type: application/json
+
+["user123"]
+
+###
+
+### Add items again for another user
+POST http://127.0.0.1:3000/cart/addItem
+Content-Type: application/json
+
+["user456", "prod-003", "USB Cable", 12.99, 3]
+
+###
+
+### Get second user's cart
+POST http://127.0.0.1:3000/cart/getCart
+Content-Type: application/json
+
+["user456"]
+
+###
+
+### Clear cart
+POST http://127.0.0.1:3000/cart/clearCart
+Content-Type: application/json
+
+["user456"]
+
+###
+
+### Try to checkout empty cart (should fail)
+POST http://127.0.0.1:3000/cart/checkout
+Content-Type: application/json
+
+["user999"]
