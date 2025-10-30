@@ -1,0 +1,33 @@
+### Add two numbers
+POST http://127.0.0.1:3000/api/calculator/add
+Content-Type: application/json
+
+{
+    "a": 5,
+    "b": 3
+}
+
+### Multiply two numbers
+POST http://127.0.0.1:3000/api/calculator/multiply
+Content-Type: application/json
+
+{
+    "a": 4,
+    "b": 7
+}
+
+### Convert celsius to fahrenheit
+POST http://127.0.0.1:3000/api/converter/celsiusToFahrenheit
+Content-Type: application/json
+
+{
+    "celsius": 25
+}
+
+### Convert kilometers to miles
+POST http://127.0.0.1:3000/api/converter/kilometersToMiles
+Content-Type: application/json
+
+{
+    "kilometers": 100
+}

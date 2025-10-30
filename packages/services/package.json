@@ -21,6 +21,7 @@
     "@jitar/health": "*",
     "@jitar/scheduling": "*",
     "@jitar/serialization": "*",
+    "@jitar/service-discovery": "*",
     "@jitar/sourcing": "*"
   }
 }

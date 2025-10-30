@@ -1,0 +1,24 @@
+{
+  "name": "@jitar/service-discovery",
+  "version": "0.1.0",
+  "description": "Service discovery library for the Jitar runtime.",
+  "author": "Masking Technology <info@masking.tech> (https://jitar.dev)",
+  "license": "MIT",
+  "type": "module",
+  "types": "dist/index.d.ts",
+  "exports": "./dist/index.js",
+  "private": true,
+  "scripts": {
+    "test": "",
+    "lint": "eslint",
+    "build": "tsc -p tsconfig.json",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "@jitar/errors": "*",
+    "@jitar/logging": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
