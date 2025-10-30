@@ -1,0 +1,10 @@
+{
+    "name": "jitar-persistence-example",
+    "version": "0.0.0",
+    "type": "module",
+    "private": true,
+    "description": "Example demonstrating Jitar persistence API",
+    "dependencies": {
+        "@jitar/persistence": "file:../../packages/persistence"
+    }
+}

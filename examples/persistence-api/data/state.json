@@ -1,0 +1,29 @@
+{
+  "user:alice": {
+    "state": {
+      "name": "Alice",
+      "email": "alice@example.com",
+      "loginCount": 2
+    },
+    "version": "652f2801-bc22-4044-8778-a9e14cf38820",
+    "lastModified": "2025-10-30T12:07:17.164Z"
+  },
+  "user:bob": {
+    "state": {
+      "name": "Bob",
+      "email": "bob@example.com",
+      "loginCount": 5
+    },
+    "version": "b6fbbe4c-bbd9-4012-b3d4-5ea08c075dd8",
+    "lastModified": "2025-10-30T12:07:17.164Z"
+  },
+  "user:carol": {
+    "state": {
+      "name": "Carol",
+      "email": "carol@example.com",
+      "loginCount": 3
+    },
+    "version": "89bad1ce-ec7f-459d-ad27-1f1585e74e3b",
+    "lastModified": "2025-10-30T12:07:17.165Z"
+  }
+}

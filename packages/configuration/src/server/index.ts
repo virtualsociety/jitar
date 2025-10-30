@@ -9,5 +9,6 @@ export { default as WorkerConfiguration } from './definitions/WorkerConfiguratio
 export { default as GatewayConfiguration } from './definitions/GatewayConfiguration';
 export { default as RepositoryConfiguration } from './definitions/RepositoryConfiguration';
 export { default as ServiceDiscoveryConfiguration } from './definitions/ServiceDiscoveryConfiguration';
+export { default as PersistenceConfiguration } from './definitions/PersistenceConfiguration';
 
 export { default as ServerConfigurationBuilder } from './ConfigurationBuilder';

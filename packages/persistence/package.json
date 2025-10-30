@@ -1,0 +1,25 @@
+{
+    "name": "@jitar/persistence",
+    "version": "0.1.0",
+    "description": "Pluggable persistence abstraction for Jitar with key-value storage",
+    "author": "Masking Technology <info@masking.tech> (https://jitar.dev)",
+    "license": "MIT",
+    "type": "module",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "scripts": {
+        "lint": "eslint",
+        "build": "tsc -p tsconfig.json",
+        "clean": "rimraf dist"
+    },
+    "dependencies": {
+        "@jitar/errors": "*",
+        "@jitar/logging": "*"
+    },
+    "devDependencies": {
+        "typescript": "5.9.3"
+    },
+    "engines": {
+        "node": ">=20.0"
+    }
+}
